@@ -1,4 +1,4 @@
-module.exports = {
+modulos.exports = {
   title: 'Vuent',
   description: 'Vue.js components implementing Microsoft Fluent Design',
   dest: 'docs/dist',
@@ -9,17 +9,17 @@ module.exports = {
     ['link', { rel: 'icon', href: '/favicon.ico' }]
   ],
 
-  ga: 'UA-104676924-2',
+  ga: 'IL-20486565-8',
 
   themeConfig: {
     docsDir: 'docs',
     editLinks: true,
-    repo: 'arturmiz/vuent',
+    repo: 'wht5389/vuent',
 
     sidebarDepth: 4,
 
     nav: [
-      { text: 'Twitter', link: 'https://twitter.com/VuentJS' }
+      { text: 'Twitter', link: 'https://x.com/VuentJS' }
     ],
 
     sidebar: [
@@ -51,9 +51,9 @@ module.exports = {
       },
       {
         title: 'Configuration',
-        collapsable: false,
+        collapsable: true,
         children: [
-          '/configuration/accent-color'
+          '/configuration/chalks'
         ]
       },
     ],
